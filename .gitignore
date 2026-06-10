@@ -1,0 +1,20 @@
+node_modules/
+dist/
+*.tsbuildinfo
+*.log
+.DS_Store
+
+# Build artifacts
+build/
+out/
+target/
+artifacts/
+cache/
+coverage/
+.cache/
+__pycache__/
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
