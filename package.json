@@ -1,11 +1,16 @@
 {
-  "name": "move-insight",
+  "name": "aptos-abi-kit",
   "version": "1.0.0",
-  "description": "Aptos Move Module Explorer & TypeScript Code Generator — inspect on-chain Move modules and generate TypeScript client code",
+  "description": "ABI-driven runtime interaction primitive for Aptos — inspect modules, call view functions, coerce args, decode results, build entry payloads, for arbitrary contracts with zero adapters",
   "type": "module",
-  "main": "dist/index.js",
+  "main": "./dist/index.js",
+  "exports": {
+    ".": "./dist/index.js",
+    "./mcp": "./dist/mcp/index.js",
+    "./langchain": "./dist/langchain/index.js"
+  },
   "bin": {
-    "move-insight": "dist/index.js"
+    "aptos-abi-kit": "dist/index.js"
   },
   "scripts": {
     "build": "tsc",
@@ -15,29 +20,33 @@
   "keywords": [
     "aptos",
     "move",
-    "blockchain",
-    "cli",
-    "codegen",
-    "typescript"
+    "abi",
+    "mcp",
+    "langchain",
+    "agent",
+    "blockchain"
   ],
   "license": "MIT",
   "author": "Michael Mann <michaelmann@disroot.org>",
   "repository": {
     "type": "git",
-    "url": "https://github.com/bymichaelmann/move-insight"
+    "url": "https://github.com/bymichaelmann/aptos-abi-kit"
   },
   "engines": {
     "node": ">=18.0.0"
   },
   "dependencies": {
     "@aptos-labs/ts-sdk": "^1.22.0",
+    "@langchain/core": "^1.2.0",
+    "@modelcontextprotocol/sdk": "^1.29.0",
     "axios": "^1.7.0",
-    "chalk": "^5.3.0",
-    "cli-table3": "^0.6.5",
-    "commander": "^12.1.0"
+    "commander": "^12.1.0",
+    "zod": "^4.4.0"
   },
   "devDependencies": {
     "@types/node": "^20.14.0",
+    "chalk": "^5.3.0",
+    "cli-table3": "^0.6.5",
     "typescript": "^5.5.0",
     "vitest": "^1.6.0"
   }

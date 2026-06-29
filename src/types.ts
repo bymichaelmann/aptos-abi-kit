@@ -84,3 +84,36 @@ export interface CodegenResult {
   moduleName: string;
   address: string;
 }
+
+/** Validation result for a function call */
+export interface ValidationResult {
+  valid: boolean;
+  errors: string[];
+}
+
+/** Validation options for validateCall */
+export interface ValidationOptions {
+  expectView?: boolean;
+  expectEntry?: boolean;
+}
+
+/** Runtime coercion error detail */
+export interface CoercionError {
+  paramIndex: number;
+  paramName: string;
+  expectedType: string;
+  received: unknown;
+  message: string;
+}
+
+/** MCP server configuration */
+export interface McpConfig {
+  network?: Network;
+  rpcUrl?: string;
+}
+
+/** LangChain tool configuration */
+export interface LangChainToolConfig {
+  network?: Network;
+  rpcUrl?: string;
+}
