@@ -33,7 +33,7 @@
     "url": "https://github.com/bymichaelmann/aptos-abi-kit"
   },
   "engines": {
-    "node": ">=18.0.0"
+    "node": ">=20.0.0"
   },
   "dependencies": {
     "@aptos-labs/ts-sdk": "^1.22.0",
