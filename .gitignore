@@ -15,6 +15,9 @@ coverage/
 __pycache__/
 .env
 
+# Test temp files
+tmp-compile-test-*/
+
 # OS files
 .DS_Store
 Thumbs.db

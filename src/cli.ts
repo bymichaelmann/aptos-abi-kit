@@ -55,9 +55,6 @@ export function createProgram(): Command {
     .option('-r, --rpc-url <url>', 'Custom RPC URL override')
     .option('--json', 'Output raw JSON')
     .action(async (address, args, options) => {
-      // Commander's argument parsing may place args differently depending on version;
-      // we normalize: if `options` is actually the args array, handle it
-      const fnName = options.function || options?.function;
       const actualArgs = Array.isArray(args) ? args : [];
       await main('view', address, { ...options, function: options.function, args: actualArgs });
     });

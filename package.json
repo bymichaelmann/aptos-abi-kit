@@ -24,7 +24,7 @@
   "author": "Michael Mann <michaelmann@disroot.org>",
   "repository": {
     "type": "git",
-    "url": "https://github.com/michaelmann/move-insight"
+    "url": "https://github.com/bymichaelmann/move-insight"
   },
   "engines": {
     "node": ">=18.0.0"

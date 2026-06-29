@@ -333,7 +333,7 @@ describe('generateTsClient', () => {
   const code = generateTsClient(sampleModule);
 
   it('generates import statement', () => {
-    expect(code).toContain("import { Aptos, AccountAddress, InputEntryFunctionData, InputViewFunctionData } from '@aptos-labs/ts-sdk'");
+    expect(code).toContain("import { Aptos, Account, AccountAddress, InputEntryFunctionData, InputViewFunctionData } from '@aptos-labs/ts-sdk'");
   });
 
   it('generates struct interface', () => {

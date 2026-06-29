@@ -54,13 +54,12 @@ Generate a typed client for the coin module:
 move-insight generate 0x1 --module aptos_coin -n mainnet -o aptos_coin.ts
 ```
 
-This produces a ready-to-use TypeScript file with:
+This produces a TypeScript client file with:
 - Import statements for `@aptos-labs/ts-sdk`
 - TypeScript interfaces for all structs
 - Typed payload builders for entry functions
-- Transaction submission wrappers
+- Transaction submission wrappers (work-in-progress, part of milestone 2)
 - View function wrappers
-- Error code constants
 
 ### Call a view function
 
@@ -129,7 +128,7 @@ move-insight generate 0x1234...abcd --module my_module -o my_module.ts
 
 # View function with arguments
 move-insight view 0x1 --module coin --function balance --json \
-  -a "0xabc...def" -n mainnet
+  "0xabc...def" -n mainnet
 
 # List modules and save to file
 move-insight list 0x1 -n mainnet -o modules.json
@@ -155,7 +154,7 @@ Move developers on Aptos currently need to:
 
 ```bash
 # Clone and install
-git clone https://github.com/michaelmann/move-insight.git
+git clone https://github.com/bymichaelmann/move-insight.git
 cd move-insight
 npm install
 
@@ -185,7 +184,7 @@ move-insight/
 
 ## Contributing
 
-Contributions are welcome! Please open an issue or submit a pull request on [GitHub](https://github.com/michaelmann/move-insight).
+Contributions are welcome! Please open an issue or submit a pull request on [GitHub](https://github.com/bymichaelmann/move-insight).
 
 - Report bugs and feature requests via GitHub issues
 - Follow the existing code style (TypeScript, strict mode)
